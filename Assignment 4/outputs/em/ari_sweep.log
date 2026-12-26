@@ -1,0 +1,29 @@
+missing_frac=0.0 mean_scale=2
+EM log-likelihood: -7523.344318054564
+Adjusted Rand index: 0.4329966225113739
+Cluster weights: [0.3   0.082 0.618]
+missing_frac=0.15 mean_scale=2
+EM log-likelihood: -6424.074368764483
+Adjusted Rand index: 0.09158975294361282
+Cluster weights: [0.245 0.695 0.06 ]
+missing_frac=0.3 mean_scale=2
+EM log-likelihood: -5289.598430578277
+Adjusted Rand index: 0.12391491367536638
+Cluster weights: [0.174 0.346 0.48 ]
+missing_frac=0.5 mean_scale=2
+EM log-likelihood: -3768.645908520405
+Adjusted Rand index: 0.057258000439241764
+Cluster weights: [0.453 0.219 0.328]
+missing_frac=0.7 mean_scale=2
+EM log-likelihood: -2406.875867492965
+Adjusted Rand index: 0.045259778624846744
+Cluster weights: [0.381 0.284 0.335]
+missing_frac=0.15 mean_scale=1
+EM log-likelihood: -6277.504391814409
+Adjusted Rand index: 0.0013176892076958958
+Cluster weights: [0.084 0.793 0.123]
+missing_frac=0.15 mean_scale=4
+EM log-likelihood: -6578.675821304323
+Adjusted Rand index: 0.8660458536211236
+Cluster weights: [0.312 0.337 0.35 ]
+DONE
